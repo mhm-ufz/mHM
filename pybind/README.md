@@ -1,5 +1,7 @@
 # mHM - Python bindings
 
+<!--! \anchor mhm_python -->
+
 [TOC]
 
 Python bindings to control mHM.

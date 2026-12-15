@@ -81,6 +81,11 @@ mHM comes with four available optimization methods:
 \li <b>Simulated Annealing:</b> Simulated Annealing is a global optimization algorithm. SA is known to require a large number of iterations before convergence (e.g. 100 times more than DDS), but finds parameter sets closer to the global minimum like DDS. Intermediate results are written to <code>anneal_results.out</code> .
 \li <b>SCE:</b> The Shuffled Complex Evolution is a global optimization algorithm which is based on the shuffling of parameter complexes. It needs more iterations compared to the DDS (e.g. 20 times more), but less compared to Simulated Annealing. The increasing computational effort (i.e. iterations) leads to more reliable estimation of the global optimum compared to DDS. Intermediate results are written to <code>sce_results.out</code> .
 
+\if FORCES_CROSSREFERENCES
+The FORCES API documents the \ref mo_mcmc "MCMC", \ref mo_dds "DDS",
+\ref mo_anneal "simulated annealing", and \ref mo_sce "SCE" implementations.
+\endif
+
 Objective functions currently implemented in mHM are:
 \li <b>NSE:</b> Nash-Sutcliffe Efficiency, assuming constant + linearly relative errors. Recommended for fitting high flows.
 \li <b>lnNSE:</b> logarithmic Nash-Sutcliffe Efficiency, recommended for fitting low flows.

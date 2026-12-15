@@ -58,11 +58,11 @@ contains
     use mo_dds, only : dds
     use mo_mcmc, only : mcmc, mcmc_stddev
     use mo_message, only : message, error_message
+    use mo_rng, only : get_timeseed
     use mo_sce, only : sce
     use mo_string_utils, only : num2str
     use mo_timer, only : timer_get, timer_start, &
                          timer_stop
-    use mo_xor4096, only : get_timeseed
 
     implicit none
 

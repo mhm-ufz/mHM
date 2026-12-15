@@ -37,7 +37,26 @@ if [[ "${phase}" == all || "${phase}" == doxygen ]]; then
   doxygen --version
   dot -V
   printf 'Generating HTML and LaTeX...\n'
-  doxygen doc/doxygen-rtd.config
+
+  forces_version="$(tr -d '\r\n' < version_forces.txt)"
+  forces_docs="https://forces.readthedocs.io/${forces_version}/"
+  tag_dir="$(mktemp -d)"
+  tag_file="${tag_dir}/forces.tag"
+  trap 'rm -f -- "${tag_file}"; rmdir -- "${tag_dir}"' EXIT
+  if curl --fail --silent --location --connect-timeout 5 --max-time 20 \
+      --output "${tag_file}" "${forces_docs}forces.tag" &&
+      grep -qm1 '^<tagfile[[:space:]>]' "${tag_file}"; then
+    printf 'Linking to the FORCES %s API documentation.\n' "${forces_version}"
+    {
+      printf '@INCLUDE = doc/doxygen-rtd.config\n'
+      printf 'TAGFILES = "%s=%s"\n' "${tag_file}" "${forces_docs}"
+      printf 'ENABLED_SECTIONS += FORCES_CROSSREFERENCES\n'
+    } | doxygen -
+  else
+    printf 'FORCES %s tag file unavailable. Building the standalone mHM manual.\n' "${forces_version}"
+    doxygen doc/doxygen-rtd.config
+  fi
+
   # Doxygen 1.18's external-search script also runs on ordinary pages, which
   # have no searchresults element. Guard its empty-query message there.
   sed -i 's/^    results.innerHTML =/    if (results) results.innerHTML =/' html/search/search.js

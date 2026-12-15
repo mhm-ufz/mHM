@@ -55,15 +55,15 @@ CPMAddPackage(
   SYSTEM YES
 )
 if(DEFINED SKBUILD_METADATA_DIR)
+  # Keep the upstream filenames together so the relative license links work.
   install(
-    FILES "${FORCES_SOURCE_DIR}/LICENSE.md"
-    DESTINATION "${SKBUILD_METADATA_DIR}/licenses"
-    RENAME "FORCES_LICENSE.md"
-  )
-  install(
-    FILES "${FORCES_SOURCE_DIR}/AUTHORS"
-    DESTINATION "${SKBUILD_METADATA_DIR}/licenses"
-    RENAME "FORCES_AUTHORS"
+    FILES
+      "${FORCES_SOURCE_DIR}/AUTHORS"
+      "${FORCES_SOURCE_DIR}/COPYING"
+      "${FORCES_SOURCE_DIR}/COPYING.LESSER"
+      "${FORCES_SOURCE_DIR}/LICENSE.md"
+      "${FORCES_SOURCE_DIR}/THIRD_PARTY_NOTICES.md"
+    DESTINATION "${SKBUILD_METADATA_DIR}/licenses/forces"
   )
 endif()
 if(BUILD_MHM_LIB_SHARED OR BUILD_MHM_LIB_PIC)

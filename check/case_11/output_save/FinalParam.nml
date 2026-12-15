@@ -7,13 +7,13 @@
   
  ! snow
  &snow1
-                       snowTreshholdTemperature =     -2.000000000000,       2.000000000000,       0.865166201913,        1,       1
+                       snowTreshholdTemperature =     -2.000000000000,       2.000000000000,       1.000000000000,        1,       1
                          degreeDayFactor_forest =      0.000100000000,       4.000000000000,       1.500000000000,        1,       1
                      degreeDayFactor_impervious =      0.000000000000,       1.000000000000,       0.500000000000,        1,       1
                        degreeDayFactor_pervious =      0.000000000000,       2.000000000000,       0.500000000000,        1,       1
-                increaseDegreeDayFactorByPrecip =      0.100000000000,       0.900000000000,       0.435979410360,        1,       1
-                      maxDegreeDayFactor_forest =      0.000000000000,       8.000000000000,       0.696320388802,        1,       1
-                  maxDegreeDayFactor_impervious =      0.000000000000,       8.000000000000,       4.577211790374,        1,       1
+                increaseDegreeDayFactorByPrecip =      0.100000000000,       0.900000000000,       0.500000000000,        1,       1
+                      maxDegreeDayFactor_forest =      0.000000000000,       8.000000000000,       3.000000000000,        1,       1
+                  maxDegreeDayFactor_impervious =      0.000000000000,       8.000000000000,       3.500000000000,        1,       1
                     maxDegreeDayFactor_pervious =      0.000000000000,       8.000000000000,       4.000000000000,        1,       1
  /
   
@@ -33,8 +33,8 @@
                                     PTF_Ks_clay =      0.003000000000,       0.013000000000,       0.006300000000,        1,       1
                               PTF_Ks_curveSlope =     60.960000000000,      60.960000000000,      60.960000000000,        0,       1
                  rootFractionCoefficient_forest =      0.900000000000,       0.999000000000,       0.970000000000,        1,       1
-             rootFractionCoefficient_impervious =      0.900000000000,       0.950000000000,       0.932535469132,        1,       1
-               rootFractionCoefficient_pervious =      0.001000000000,       0.090000000000,       0.012534005428,        1,       1
+             rootFractionCoefficient_impervious =      0.900000000000,       0.950000000000,       0.930000000000,        1,       1
+               rootFractionCoefficient_pervious =      0.001000000000,       0.090000000000,       0.020000000000,        1,       1
                         infiltrationShapeFactor =      1.000000000000,       4.000000000000,       1.750000000000,        1,       1
  /
   
@@ -54,7 +54,7 @@
  &interflow1
                  interflowStorageCapacityFactor =     75.000000000000,     200.000000000000,      85.000000000000,        1,       1
                        interflowRecession_slope =      0.000000000000,      10.000000000000,       7.000000000000,        1,       1
-                  fastInterflowRecession_forest =      1.000000000000,       3.000000000000,       1.759976790374,        1,       1
+                  fastInterflowRecession_forest =      1.000000000000,       3.000000000000,       1.500000000000,        1,       1
                       slowInterflowRecession_Ks =      1.000000000000,      30.000000000000,      15.000000000000,        1,       1
                           exponentSlowInterflow =      0.050000000000,       0.300000000000,       0.125000000000,        1,       1
  /
@@ -82,7 +82,7 @@
                                   GeoParam(7,:) =      1.000000000000,    1000.000000000000,     100.000000000000,        1,       1
                                   GeoParam(8,:) =      1.000000000000,    1000.000000000000,     100.000000000000,        0,       1
                                   GeoParam(9,:) =      1.000000000000,    1000.000000000000,     100.000000000000,        1,       1
-                                 GeoParam(10,:) =      1.000000000000,    1000.000000000000,     135.956664578167,        1,       1
+                                 GeoParam(10,:) =      1.000000000000,    1000.000000000000,     100.000000000000,        1,       1
  /
   
  ! neutrons
