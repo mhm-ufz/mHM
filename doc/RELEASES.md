@@ -2,6 +2,12 @@
 
 [TOC]
 
+## Unreleased
+
+### Changes
+
+- update to FORCES v0.12.0. The new random number generator can change calibrated parameter sets even with the same seed across versions. Resume existing SCE or MCMC checkpoints using the FORCES version that wrote them. [FORCES v0.12.0 release notes](https://git.ufz.de/chs/forces/-/blob/v0.12.0/doc/CHANGELOG.md)
+
 ## mHM v5.13.4 (Jul 2026)
 
 ### Enhancements

@@ -1,5 +1,7 @@
 # Building documentation and coverage {#documentation_build}
 
+<!--! [TOC] -->
+
 These commands apply to the legacy `v5.x` branch. Run them from the repository root.
 
 ## HTML and PDF manual
@@ -44,6 +46,21 @@ PDFs without Cairo compression, avoiding Tectonic 0.15's PDF import failures.
 The documentation job retains `html/`, `mhm_doc.pdf`, and Doxygen logs as job
 artifacts. This legacy branch has no GitLab Pages deployment, so it cannot replace
 the main branch site.
+
+## FORCES cross-references {#forces_api}
+
+The Read the Docs build reads `version_forces.txt` and looks for `forces.tag` in
+the corresponding version of the [FORCES manual](https://forces.readthedocs.io/).
+When a tag is available, the generated HTML links to that version's API.
+Development versions without a published tag still produce the standalone mHM
+manual. Local and GitLab builds generate the standalone manual directly.
+
+<!--!
+\if FORCES_CROSSREFERENCES
+For example, the \ref mo_optimization "mHM calibration module" uses the FORCES
+\ref mo_rng::get_timeseed "clock-based seed helper".
+\endif
+-->
 
 ## Fortran coverage
 

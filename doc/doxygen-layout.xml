@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doxygenlayout version="2.0">
+  <navindex>
+    <tab type="mainpage" visible="yes" title="mHM v5"/>
+    <tab type="usergroup" visible="yes" title="Guides" url="[none]">
+      <tab type="user" title="Getting started" url="@ref getstarted"/>
+      <tab type="user" title="Compilation" url="@ref compilation"/>
+      <tab type="user" title="Cygwin details" url="@ref cygwin"/>
+      <tab type="user" title="Python bindings" url="@ref mhm_python"/>
+      <tab type="user" title="Visualizing model output" url="@ref output"/>
+      <tab type="user" title="Building the documentation" url="@ref documentation_build"/>
+    </tab>
+    <tab type="usergroup" visible="yes" title="Configuration" url="[none]">
+      <tab type="user" title="Data preparation" url="@ref data"/>
+      <tab type="user" title="Setting up a new basin" url="@ref check_protocols"/>
+      <tab type="user" title="Calibration options" url="@ref calopt"/>
+      <tab type="usergroup" title="Namelists" url="[none]">
+        <tab type="user" title="Model configuration" url="@ref mhm.nml"/>
+        <tab type="user" title="Model parameters" url="@ref mhm_parameter.nml"/>
+        <tab type="user" title="mHM outputs" url="@ref mhm_outputs.nml"/>
+        <tab type="user" title="mRM outputs" url="@ref mrm_outputs.nml"/>
+      </tab>
+    </tab>
+    <tab type="usergroup" visible="yes" title="About" url="[none]">
+      <tab type="user" title="mRM overview" url="@ref mRM"/>
+      <tab type="user" title="Example basin" url="@ref testbasin"/>
+      <tab type="user" title="Publications" url="@ref publications"/>
+      <tab type="user" title="Release history" url="@ref releases"/>
+      <tab type="user" title="License" url="md__l_i_c_e_n_s_e.html"/>
+    </tab>
+    <tab type="topics" visible="yes" title="Model components"/>
+    <tab type="usergroup" visible="yes" title="API reference" url="[none]">
+      <tab type="namespaces" visible="yes" title="Modules and packages">
+        <tab type="namespacelist" visible="yes" title="Module and package list"/>
+        <tab type="namespacemembers" visible="yes" title="Procedures and variables"/>
+      </tab>
+      <tab type="classes" visible="yes" title="Derived types">
+        <tab type="classlist" visible="yes" title="Type list"/>
+        <tab type="classindex" visible="$ALPHABETICAL_INDEX" title="Type index"/>
+        <tab type="hierarchy" visible="yes" title="Type hierarchy"/>
+        <tab type="classmembers" visible="yes" title="Type members"/>
+      </tab>
+      <tab type="files" visible="yes" title="Source files">
+        <tab type="filelist" visible="yes" title="File list"/>
+        <tab type="globals" visible="yes" title="File members"/>
+      </tab>
+      <tab type="user" title="FORCES cross-references" url="@ref forces_api"/>
+    </tab>
+  </navindex>
+</doxygenlayout>
